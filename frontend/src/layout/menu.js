@@ -155,7 +155,8 @@ export const menuTree = [
           { title: '流程管理', path: '/oa/flow' }
         ]
       },
-      { title: '应用中心', path: '/app/center' }
+      { title: '应用中心', path: '/app/center' },
+      { title: '自动售货机', path: '/app/vending' }
     ]
   },
   {
